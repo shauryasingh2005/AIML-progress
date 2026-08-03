@@ -1,0 +1,13 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+
+# Installer files
+*.exe
+
+# IDE configs and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
